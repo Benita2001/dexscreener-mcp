@@ -8,7 +8,6 @@ Built for: OpenClaw / Claude Code / Claude Desktop
 Author: BigBeni (PMC)
 """
 
-import json
 import httpx
 from typing import Optional
 from pydantic import BaseModel, Field, ConfigDict
